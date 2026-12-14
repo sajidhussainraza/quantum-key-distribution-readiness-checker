@@ -1,0 +1,86 @@
+Quantum Key Distribution Readiness Checker
+==========================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - QKD-link-1: 0.0/100 (critical)
+  - QKD-link-2: 0.0/100 (high)
+  - QKD-link-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] QKD-link-1: Classical channel is not authenticated
+  Unauthenticated QKD classical traffic invites man-in-the-middle attacks.
+  Fix: Authenticate the classical channel with pre-shared or PQC signatures.
+[CRITICAL] QKD-link-2: Classical channel is not authenticated
+  Unauthenticated QKD classical traffic invites man-in-the-middle attacks.
+  Fix: Authenticate the classical channel with pre-shared or PQC signatures.
+[CRITICAL] QKD-link-3: Classical channel is not authenticated
+  Unauthenticated QKD classical traffic invites man-in-the-middle attacks.
+  Fix: Authenticate the classical channel with pre-shared or PQC signatures.
+[HIGH] QKD-link-1: Key rate has no headroom
+  Links running near capacity starve applications when fibre conditions shift.
+  Fix: Provision key rate at least twice peak application demand.
+[HIGH] QKD-link-1: No post-quantum fallback
+  A cut fibre or failed QKD device must not force classical-only keys.
+  Fix: Configure hybrid PQC key exchange as automatic fallback.
+[HIGH] QKD-link-1: Trusted nodes are not documented
+  Every trusted relay sees key material; undocumented nodes hide that risk.
+  Fix: Document every trusted node, its operator and physical controls.
+[HIGH] QKD-link-2: Key rate has no headroom
+  Links running near capacity starve applications when fibre conditions shift.
+  Fix: Provision key rate at least twice peak application demand.
+[HIGH] QKD-link-2: No post-quantum fallback
+  A cut fibre or failed QKD device must not force classical-only keys.
+  Fix: Configure hybrid PQC key exchange as automatic fallback.
+[HIGH] QKD-link-2: Trusted nodes are not documented
+  Every trusted relay sees key material; undocumented nodes hide that risk.
+  Fix: Document every trusted node, its operator and physical controls.
+[HIGH] QKD-link-3: Key rate has no headroom
+  Links running near capacity starve applications when fibre conditions shift.
+  Fix: Provision key rate at least twice peak application demand.
+[HIGH] QKD-link-3: No post-quantum fallback
+  A cut fibre or failed QKD device must not force classical-only keys.
+  Fix: Configure hybrid PQC key exchange as automatic fallback.
+[HIGH] QKD-link-3: Trusted nodes are not documented
+  Every trusted relay sees key material; undocumented nodes hide that risk.
+  Fix: Document every trusted node, its operator and physical controls.
+[MEDIUM] QKD-link-1: Single fibre path
+  One dig-in kills key supply for every dependent service.
+  Fix: Provide a diverse second path or store-and-forward key buffering.
+[MEDIUM] QKD-link-1: Keys not held in an HSM
+  Delivered keys in software erase the quantum advantage.
+  Fix: Deliver keys into an HSM or equivalent key store.
+[MEDIUM] QKD-link-1: No detector side-channel review
+  Detector blinding and Trojan-horse attacks break naive QKD assumptions.
+  Fix: Require a side-channel evaluation for the deployed hardware.
+[MEDIUM] QKD-link-2: Single fibre path
+  One dig-in kills key supply for every dependent service.
+  Fix: Provide a diverse second path or store-and-forward key buffering.
+[MEDIUM] QKD-link-2: Keys not held in an HSM
+  Delivered keys in software erase the quantum advantage.
+  Fix: Deliver keys into an HSM or equivalent key store.
+[MEDIUM] QKD-link-2: No detector side-channel review
+  Detector blinding and Trojan-horse attacks break naive QKD assumptions.
+  Fix: Require a side-channel evaluation for the deployed hardware.
+[MEDIUM] QKD-link-3: Single fibre path
+  One dig-in kills key supply for every dependent service.
+  Fix: Provide a diverse second path or store-and-forward key buffering.
+[MEDIUM] QKD-link-3: Keys not held in an HSM
+  Delivered keys in software erase the quantum advantage.
+  Fix: Deliver keys into an HSM or equivalent key store.
+[MEDIUM] QKD-link-3: No detector side-channel review
+  Detector blinding and Trojan-horse attacks break naive QKD assumptions.
+  Fix: Require a side-channel evaluation for the deployed hardware.
+[LOW] QKD-link-1: Link distance not verified in spec
+  Over-distance links silently degrade key rate and error rates.
+  Fix: Verify span loss and distance against vendor specification.
+[LOW] QKD-link-2: Link distance not verified in spec
+  Over-distance links silently degrade key rate and error rates.
+  Fix: Verify span loss and distance against vendor specification.
+[LOW] QKD-link-3: Link distance not verified in spec
+  Over-distance links silently degrade key rate and error rates.
+  Fix: Verify span loss and distance against vendor specification.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

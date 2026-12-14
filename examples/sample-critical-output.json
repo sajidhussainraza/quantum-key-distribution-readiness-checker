@@ -1,0 +1,221 @@
+{
+  "tool": "quantum-key-distribution-readiness-checker",
+  "version": "1.0.0",
+  "title": "Quantum Key Distribution Readiness Checker",
+  "organization": "Example Organization",
+  "score": 0.0,
+  "grade": "F",
+  "verdict": "CRITICAL",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "QKD-link-1",
+      "score": 0.0,
+      "label": "critical"
+    },
+    {
+      "id": "QKD-link-2",
+      "score": 0.0,
+      "label": "high"
+    },
+    {
+      "id": "QKD-link-3",
+      "score": 0.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "QKD-link-1",
+      "id": "authenticated_classical_channel",
+      "title": "Classical channel is not authenticated",
+      "detail": "Unauthenticated QKD classical traffic invites man-in-the-middle attacks.",
+      "fix": "Authenticate the classical channel with pre-shared or PQC signatures."
+    },
+    {
+      "severity": "critical",
+      "subject": "QKD-link-2",
+      "id": "authenticated_classical_channel",
+      "title": "Classical channel is not authenticated",
+      "detail": "Unauthenticated QKD classical traffic invites man-in-the-middle attacks.",
+      "fix": "Authenticate the classical channel with pre-shared or PQC signatures."
+    },
+    {
+      "severity": "critical",
+      "subject": "QKD-link-3",
+      "id": "authenticated_classical_channel",
+      "title": "Classical channel is not authenticated",
+      "detail": "Unauthenticated QKD classical traffic invites man-in-the-middle attacks.",
+      "fix": "Authenticate the classical channel with pre-shared or PQC signatures."
+    },
+    {
+      "severity": "high",
+      "subject": "QKD-link-1",
+      "id": "key_rate_headroom",
+      "title": "Key rate has no headroom",
+      "detail": "Links running near capacity starve applications when fibre conditions shift.",
+      "fix": "Provision key rate at least twice peak application demand."
+    },
+    {
+      "severity": "high",
+      "subject": "QKD-link-1",
+      "id": "pqc_fallback",
+      "title": "No post-quantum fallback",
+      "detail": "A cut fibre or failed QKD device must not force classical-only keys.",
+      "fix": "Configure hybrid PQC key exchange as automatic fallback."
+    },
+    {
+      "severity": "high",
+      "subject": "QKD-link-1",
+      "id": "trusted_nodes_documented",
+      "title": "Trusted nodes are not documented",
+      "detail": "Every trusted relay sees key material; undocumented nodes hide that risk.",
+      "fix": "Document every trusted node, its operator and physical controls."
+    },
+    {
+      "severity": "high",
+      "subject": "QKD-link-2",
+      "id": "key_rate_headroom",
+      "title": "Key rate has no headroom",
+      "detail": "Links running near capacity starve applications when fibre conditions shift.",
+      "fix": "Provision key rate at least twice peak application demand."
+    },
+    {
+      "severity": "high",
+      "subject": "QKD-link-2",
+      "id": "pqc_fallback",
+      "title": "No post-quantum fallback",
+      "detail": "A cut fibre or failed QKD device must not force classical-only keys.",
+      "fix": "Configure hybrid PQC key exchange as automatic fallback."
+    },
+    {
+      "severity": "high",
+      "subject": "QKD-link-2",
+      "id": "trusted_nodes_documented",
+      "title": "Trusted nodes are not documented",
+      "detail": "Every trusted relay sees key material; undocumented nodes hide that risk.",
+      "fix": "Document every trusted node, its operator and physical controls."
+    },
+    {
+      "severity": "high",
+      "subject": "QKD-link-3",
+      "id": "key_rate_headroom",
+      "title": "Key rate has no headroom",
+      "detail": "Links running near capacity starve applications when fibre conditions shift.",
+      "fix": "Provision key rate at least twice peak application demand."
+    },
+    {
+      "severity": "high",
+      "subject": "QKD-link-3",
+      "id": "pqc_fallback",
+      "title": "No post-quantum fallback",
+      "detail": "A cut fibre or failed QKD device must not force classical-only keys.",
+      "fix": "Configure hybrid PQC key exchange as automatic fallback."
+    },
+    {
+      "severity": "high",
+      "subject": "QKD-link-3",
+      "id": "trusted_nodes_documented",
+      "title": "Trusted nodes are not documented",
+      "detail": "Every trusted relay sees key material; undocumented nodes hide that risk.",
+      "fix": "Document every trusted node, its operator and physical controls."
+    },
+    {
+      "severity": "medium",
+      "subject": "QKD-link-1",
+      "id": "fibre_path_diversity",
+      "title": "Single fibre path",
+      "detail": "One dig-in kills key supply for every dependent service.",
+      "fix": "Provide a diverse second path or store-and-forward key buffering."
+    },
+    {
+      "severity": "medium",
+      "subject": "QKD-link-1",
+      "id": "key_storage_hsm",
+      "title": "Keys not held in an HSM",
+      "detail": "Delivered keys in software erase the quantum advantage.",
+      "fix": "Deliver keys into an HSM or equivalent key store."
+    },
+    {
+      "severity": "medium",
+      "subject": "QKD-link-1",
+      "id": "side_channel_review",
+      "title": "No detector side-channel review",
+      "detail": "Detector blinding and Trojan-horse attacks break naive QKD assumptions.",
+      "fix": "Require a side-channel evaluation for the deployed hardware."
+    },
+    {
+      "severity": "medium",
+      "subject": "QKD-link-2",
+      "id": "fibre_path_diversity",
+      "title": "Single fibre path",
+      "detail": "One dig-in kills key supply for every dependent service.",
+      "fix": "Provide a diverse second path or store-and-forward key buffering."
+    },
+    {
+      "severity": "medium",
+      "subject": "QKD-link-2",
+      "id": "key_storage_hsm",
+      "title": "Keys not held in an HSM",
+      "detail": "Delivered keys in software erase the quantum advantage.",
+      "fix": "Deliver keys into an HSM or equivalent key store."
+    },
+    {
+      "severity": "medium",
+      "subject": "QKD-link-2",
+      "id": "side_channel_review",
+      "title": "No detector side-channel review",
+      "detail": "Detector blinding and Trojan-horse attacks break naive QKD assumptions.",
+      "fix": "Require a side-channel evaluation for the deployed hardware."
+    },
+    {
+      "severity": "medium",
+      "subject": "QKD-link-3",
+      "id": "fibre_path_diversity",
+      "title": "Single fibre path",
+      "detail": "One dig-in kills key supply for every dependent service.",
+      "fix": "Provide a diverse second path or store-and-forward key buffering."
+    },
+    {
+      "severity": "medium",
+      "subject": "QKD-link-3",
+      "id": "key_storage_hsm",
+      "title": "Keys not held in an HSM",
+      "detail": "Delivered keys in software erase the quantum advantage.",
+      "fix": "Deliver keys into an HSM or equivalent key store."
+    },
+    {
+      "severity": "medium",
+      "subject": "QKD-link-3",
+      "id": "side_channel_review",
+      "title": "No detector side-channel review",
+      "detail": "Detector blinding and Trojan-horse attacks break naive QKD assumptions.",
+      "fix": "Require a side-channel evaluation for the deployed hardware."
+    },
+    {
+      "severity": "low",
+      "subject": "QKD-link-1",
+      "id": "distance_within_spec",
+      "title": "Link distance not verified in spec",
+      "detail": "Over-distance links silently degrade key rate and error rates.",
+      "fix": "Verify span loss and distance against vendor specification."
+    },
+    {
+      "severity": "low",
+      "subject": "QKD-link-2",
+      "id": "distance_within_spec",
+      "title": "Link distance not verified in spec",
+      "detail": "Over-distance links silently degrade key rate and error rates.",
+      "fix": "Verify span loss and distance against vendor specification."
+    },
+    {
+      "severity": "low",
+      "subject": "QKD-link-3",
+      "id": "distance_within_spec",
+      "title": "Link distance not verified in spec",
+      "detail": "Over-distance links silently degrade key rate and error rates.",
+      "fix": "Verify span loss and distance against vendor specification."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,QKD-link-1,authenticated_classical_channel,Classical channel is not authenticated,Unauthenticated QKD classical traffic invites man-in-the-middle attacks.,Authenticate the classical channel with pre-shared or PQC signatures.,0.0,F,CRITICAL
+critical,QKD-link-2,authenticated_classical_channel,Classical channel is not authenticated,Unauthenticated QKD classical traffic invites man-in-the-middle attacks.,Authenticate the classical channel with pre-shared or PQC signatures.,0.0,F,CRITICAL
+critical,QKD-link-3,authenticated_classical_channel,Classical channel is not authenticated,Unauthenticated QKD classical traffic invites man-in-the-middle attacks.,Authenticate the classical channel with pre-shared or PQC signatures.,0.0,F,CRITICAL
+high,QKD-link-1,key_rate_headroom,Key rate has no headroom,Links running near capacity starve applications when fibre conditions shift.,Provision key rate at least twice peak application demand.,0.0,F,CRITICAL
+high,QKD-link-1,pqc_fallback,No post-quantum fallback,A cut fibre or failed QKD device must not force classical-only keys.,Configure hybrid PQC key exchange as automatic fallback.,0.0,F,CRITICAL
+high,QKD-link-1,trusted_nodes_documented,Trusted nodes are not documented,Every trusted relay sees key material; undocumented nodes hide that risk.,"Document every trusted node, its operator and physical controls.",0.0,F,CRITICAL
+high,QKD-link-2,key_rate_headroom,Key rate has no headroom,Links running near capacity starve applications when fibre conditions shift.,Provision key rate at least twice peak application demand.,0.0,F,CRITICAL
+high,QKD-link-2,pqc_fallback,No post-quantum fallback,A cut fibre or failed QKD device must not force classical-only keys.,Configure hybrid PQC key exchange as automatic fallback.,0.0,F,CRITICAL
+high,QKD-link-2,trusted_nodes_documented,Trusted nodes are not documented,Every trusted relay sees key material; undocumented nodes hide that risk.,"Document every trusted node, its operator and physical controls.",0.0,F,CRITICAL
+high,QKD-link-3,key_rate_headroom,Key rate has no headroom,Links running near capacity starve applications when fibre conditions shift.,Provision key rate at least twice peak application demand.,0.0,F,CRITICAL
+high,QKD-link-3,pqc_fallback,No post-quantum fallback,A cut fibre or failed QKD device must not force classical-only keys.,Configure hybrid PQC key exchange as automatic fallback.,0.0,F,CRITICAL
+high,QKD-link-3,trusted_nodes_documented,Trusted nodes are not documented,Every trusted relay sees key material; undocumented nodes hide that risk.,"Document every trusted node, its operator and physical controls.",0.0,F,CRITICAL
+medium,QKD-link-1,fibre_path_diversity,Single fibre path,One dig-in kills key supply for every dependent service.,Provide a diverse second path or store-and-forward key buffering.,0.0,F,CRITICAL
+medium,QKD-link-1,key_storage_hsm,Keys not held in an HSM,Delivered keys in software erase the quantum advantage.,Deliver keys into an HSM or equivalent key store.,0.0,F,CRITICAL
+medium,QKD-link-1,side_channel_review,No detector side-channel review,Detector blinding and Trojan-horse attacks break naive QKD assumptions.,Require a side-channel evaluation for the deployed hardware.,0.0,F,CRITICAL
+medium,QKD-link-2,fibre_path_diversity,Single fibre path,One dig-in kills key supply for every dependent service.,Provide a diverse second path or store-and-forward key buffering.,0.0,F,CRITICAL
+medium,QKD-link-2,key_storage_hsm,Keys not held in an HSM,Delivered keys in software erase the quantum advantage.,Deliver keys into an HSM or equivalent key store.,0.0,F,CRITICAL
+medium,QKD-link-2,side_channel_review,No detector side-channel review,Detector blinding and Trojan-horse attacks break naive QKD assumptions.,Require a side-channel evaluation for the deployed hardware.,0.0,F,CRITICAL
+medium,QKD-link-3,fibre_path_diversity,Single fibre path,One dig-in kills key supply for every dependent service.,Provide a diverse second path or store-and-forward key buffering.,0.0,F,CRITICAL
+medium,QKD-link-3,key_storage_hsm,Keys not held in an HSM,Delivered keys in software erase the quantum advantage.,Deliver keys into an HSM or equivalent key store.,0.0,F,CRITICAL
+medium,QKD-link-3,side_channel_review,No detector side-channel review,Detector blinding and Trojan-horse attacks break naive QKD assumptions.,Require a side-channel evaluation for the deployed hardware.,0.0,F,CRITICAL
+low,QKD-link-1,distance_within_spec,Link distance not verified in spec,Over-distance links silently degrade key rate and error rates.,Verify span loss and distance against vendor specification.,0.0,F,CRITICAL
+low,QKD-link-2,distance_within_spec,Link distance not verified in spec,Over-distance links silently degrade key rate and error rates.,Verify span loss and distance against vendor specification.,0.0,F,CRITICAL
+low,QKD-link-3,distance_within_spec,Link distance not verified in spec,Over-distance links silently degrade key rate and error rates.,Verify span loss and distance against vendor specification.,0.0,F,CRITICAL

@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "qkd_links": [
+    {
+      "id": "QKD-link-1",
+      "criticality": "critical",
+      "authenticated_classical_channel": true,
+      "trusted_nodes_documented": true,
+      "key_rate_headroom": true,
+      "pqc_fallback": true,
+      "fibre_path_diversity": true,
+      "side_channel_review": true,
+      "key_storage_hsm": true,
+      "distance_within_spec": true
+    },
+    {
+      "id": "QKD-link-2",
+      "criticality": "high",
+      "authenticated_classical_channel": true,
+      "trusted_nodes_documented": true,
+      "key_rate_headroom": true,
+      "pqc_fallback": true,
+      "fibre_path_diversity": true,
+      "side_channel_review": true,
+      "key_storage_hsm": true,
+      "distance_within_spec": true
+    },
+    {
+      "id": "QKD-link-3",
+      "criticality": "medium",
+      "authenticated_classical_channel": true,
+      "trusted_nodes_documented": true,
+      "key_rate_headroom": true,
+      "pqc_fallback": true,
+      "fibre_path_diversity": true,
+      "side_channel_review": true,
+      "key_storage_hsm": true,
+      "distance_within_spec": true
+    }
+  ]
+}
